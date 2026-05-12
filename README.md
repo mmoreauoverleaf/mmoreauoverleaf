@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+This is just a place for me to share some things I'm tinkering with. 
+
 <!--
 **mmoreauoverleaf/mmoreauoverleaf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
